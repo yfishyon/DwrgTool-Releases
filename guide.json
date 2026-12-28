@@ -1,0 +1,13 @@
+{
+  "title": "公告教程",
+  "items": [
+    { "type": "text", "style": "heading", "text": "激活与授权" },
+    { "type": "text", "style": "body", "text": "1. 打开 APP，输入卡密并点击「绑定并激活」。\n2. 在「选择游戏版本」中选择要修改的游戏版本（官服 / 4399 等）。\n3. 点击「去授权」，选择 SAF 授权（推荐）或 Shizuku 授权。" },
+    { "type": "text", "style": "heading", "text": "功能与补丁" },
+    { "type": "text", "style": "body", "text": "勾选需要开启的功能，例如「解锁高帧率」「模仿者功能」等，然后点击底部「应用」。\n等待提示成功后，重新启动第五人格即可生效。\n\n「检查状态」可以查看当前脚本包已应用的功能；\n「还原原版」可以恢复游戏原始脚本。" },
+    { "type": "text", "style": "heading", "text": "强制清除缓存" },
+    { "type": "text", "style": "body", "text": "如果游戏热更新后补丁失效或出现异常，点击「强制清除缓存」。\n清除后请重新打开第五人格，等待游戏更新完成，再回到 APP 进行补丁操作。" },
+    { "type": "text", "style": "note", "text": "提示：本页面内容读取自公开仓库 DwrgTool-Releases 的 guide.json，可按顺序放置文字和图片。" },
+    { "type": "image", "path": "guide/icon.png", "caption": "窥视者" }
+  ]
+}
